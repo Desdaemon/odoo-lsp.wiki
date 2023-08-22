@@ -8,3 +8,4 @@
 ### For `template`s
 [<img alt="template inherit_id demo" src="https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.2.gif" height="686">](https://asciinema.org/a/603783)
 
+### For `*.env.ref()`
