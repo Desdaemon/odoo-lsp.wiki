@@ -1,1 +1,1 @@
- Welcome!
+Welcome to the odoo-lsp wiki! Check out the pages on the sidebar to learn more about how to use odoo-lsp and its various features.
