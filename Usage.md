@@ -1,5 +1,3 @@
-## Usage
-
 odoo-lsp operates based on a concepts of *roots* and allows strict management of which roots to include.
 In short, they are similar to the arguments passed to `--addons-path` when starting an Odoo server.
 By default, when starting an editing session the only root is the working directory, and you can configure
