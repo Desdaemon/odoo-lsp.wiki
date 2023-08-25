@@ -7,7 +7,7 @@
 
 ## Completion, definition and references for models
 
-- `env[]`
+- `*.env[]`
 - `inherit=`
 - relational fields
 
