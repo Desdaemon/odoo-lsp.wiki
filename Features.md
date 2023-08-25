@@ -15,4 +15,7 @@
 
 ## Browse records and models
 
+- VSCode: <kbd>Ctrl+T</kbd>, or **Quick Open** <kbd>Ctrl+P</kbd> and prefix with `#`
+- Helix: <kbd>gS</kbd> in normal mode
+
 [![symbols demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/symbols.gif)](https://asciinema.org/a/604560)
