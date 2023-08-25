@@ -51,5 +51,6 @@ This avoids loading `15` as a root and prevents issues with code completion.
   - Paid plugin, only for IntelliJ IDEA
   - VSCode port in the works
 - [Odoo Autocompletion Support](https://plugins.jetbrains.com/plugin/13083-odoo-autocompletion-support) by WT-IO-IT GmbH
+  - https://github.com/wt-io-it/odoo-pycharm-plugin
   - Free plugin, only for IntelliJ IDEA
   - The basis for this LSP
