@@ -2,6 +2,7 @@
 
 - `*.env.ref()`
 - `inherit_id=`
+- `id=` (references)
 
 [![inherit_id demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.gif)](https://asciinema.org/a/604546)
 
@@ -10,6 +11,7 @@
 - `*.env[]`
 - `_inherit=`
 - relational fields
+- `_name=` (references)
 
 [![model demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/model.gif)](https://asciinema.org/a/604545)
 
