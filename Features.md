@@ -1,4 +1,4 @@
-## Completion and definition for `inherit_id` XML references
+## Completion, definition and references for `inherit_id` XML references
 
 - `*.env.ref()`
 - `inherit_id=`
@@ -8,7 +8,7 @@
 ## Completion, definition and references for models
 
 - `*.env[]`
-- `inherit=`
+- `_inherit=`
 - relational fields
 
 [![model demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/model.gif)](https://asciinema.org/a/604545)
