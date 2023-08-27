@@ -19,3 +19,7 @@ This tells odoo-lsp to index *only* the roots specified, and only index other mo
 ### `odoo-lsp.module.roots`
 
 Accepts a list of paths (can be globbed) of *roots* to index, similar to `--addons-path`.
+
+### `odoo-lsp.symbols.limit`
+
+The maximum number of items to show in the workspace symbols browser.
