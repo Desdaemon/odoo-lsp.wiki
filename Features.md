@@ -18,4 +18,10 @@
 - VSCode: <kbd>Ctrl+T</kbd>, or **Quick Open** <kbd>Ctrl+P</kbd> and prefix with `#`
 - Helix: <kbd>gS</kbd> in normal mode
 
+By default, records and models are matched by prefix, unless when the query contains a period in which case
+it will be parsed as a module-scoped query. For example `base.view_` searches for:
+- all records whose `id` starts with `view_`
+- all models whose `_name` starts with `view_`
+- both of which were defined in the `base` module
+
 [![symbols demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/symbols.gif)](https://asciinema.org/a/604560)
