@@ -1,21 +1,28 @@
-## Completion, definition and references for `inherit_id` XML references
+## Legend
+- :snake: Python
+- :memo: XML
+- :coffee: JavaScript
 
-- `*.env.ref()`
-- `inherit_id=`
-- `id=` (references)
+## Completion, definition and references for relational fields
+- :snake: `*.env.ref()`
+- :memo: `inherit_id=`
+- :memo: `id=` (references only)
+- :memo: `ref=`
 
 [![inherit_id demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.gif)](https://asciinema.org/a/604546)
 
 ## Completion, definition and references for models
-
-- `*.env[]`
-- `_inherit=`
-- relational fields
-- `_name=` (references)
+- :snake: `*.env[]`
+- :snake: `_inherit=`
+- :snake: `comodel_name` for relational fields
+- :snake: `_name=` (references only)
 
 [![model demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/model.gif)](https://asciinema.org/a/604545)
 
-## Browse records and models
+## Completion for model fields
+- :memo: `name=`
+
+## Browse records and models :snake: :memo:
 
 - VSCode: <kbd>Ctrl+T</kbd>, or **Quick Open** <kbd>Ctrl+P</kbd> and prefix with `#`
 - Helix: <kbd>gS</kbd> in normal mode
