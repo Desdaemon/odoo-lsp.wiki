@@ -3,7 +3,7 @@
 - :memo: XML
 - :coffee: JavaScript
 
-## Completion, definition and references for relational fields
+## Completion, definition and references for XML records
 - :snake: `*.env.ref()`
 - :memo: `inherit_id=`
 - :memo: `id=` (references only)
