@@ -25,7 +25,7 @@
 
 [![field demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/fields.gif)](https://asciinema.org/a/605164)
 
-## Browse records and models :snake: :memo:
+## Browse records and models 🐍 📝
 
 - VSCode: <kbd>Ctrl+T</kbd>, or **Quick Open** <kbd>Ctrl+P</kbd> and prefix with `#`
 - Helix: <kbd>gS</kbd> in normal mode
