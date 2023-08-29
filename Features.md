@@ -22,6 +22,8 @@
 ## Completion for model fields
 - :memo: `name=`
 
+[![field demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/fields.gif)](https://asciinema.org/a/605164)
+
 ## Browse records and models :snake: :memo:
 
 - VSCode: <kbd>Ctrl+T</kbd>, or **Quick Open** <kbd>Ctrl+P</kbd> and prefix with `#`
