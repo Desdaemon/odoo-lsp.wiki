@@ -22,6 +22,7 @@
 
 ## Completion for model fields
 - :memo: `name=`
+- :snake: `Model.field`
 
 [![field demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/fields.gif)](https://asciinema.org/a/605164)
 
