@@ -20,7 +20,7 @@
 
 [![model demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/model.gif)](https://asciinema.org/a/604545)
 
-## Completion for model fields
+## Completion and definition for model fields
 - :memo: `name=`
 - :snake: `Model.field`
 
