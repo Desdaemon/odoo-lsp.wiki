@@ -9,6 +9,7 @@
 - :memo: `inherit_id=`
 - :memo: `id=` (references only)
 - :memo: `ref=`
+- :memo: `<menuitem parent=".." />`
 
 [![inherit_id demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.gif)](https://asciinema.org/a/604546)
 
