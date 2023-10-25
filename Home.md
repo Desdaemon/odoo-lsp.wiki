@@ -53,7 +53,7 @@ This avoids loading `15` as a root and prevents issues with code completion.
 
 - [Odoo](https://plugins.jetbrains.com/plugin/13499-odoo) by Trịnh Anh Ngọc
   - Paid plugin, only for IntelliJ IDEA
-  - VSCode port in the works
+  - [VSCode port](https://marketplace.visualstudio.com/items?itemName=trinhanhngoc.vscode-odoo) available
 - [Odoo Autocompletion Support](https://plugins.jetbrains.com/plugin/13083-odoo-autocompletion-support) by WT-IO-IT GmbH
   - https://github.com/wt-io-it/odoo-pycharm-plugin
   - Free plugin, only for IntelliJ IDEA
