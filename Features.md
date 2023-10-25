@@ -13,6 +13,11 @@
 
 [![inherit_id demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.gif)](https://asciinema.org/a/604546)
 
+## :memo: Completion, definition and references for QWeb templates
+
+- `t-inherit=`, `t-call=`
+  - No usage references yet
+
 ## Completion, definition and references for models
 - :snake: `*.env[]`
 - :snake: `_inherit=`
