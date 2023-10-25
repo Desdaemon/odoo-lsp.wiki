@@ -23,3 +23,18 @@ Accepts a list of paths (can be globbed) of *roots* to index, similar to `--addo
 ### `odoo-lsp.symbols.limit`
 
 The maximum number of items to show in the workspace symbols browser.
+
+### `odoo-lsp.references.limit`
+
+The maximum number of model/record references to retrieve at once.
+
+### `odoo-lsp.binary.preferNightly`
+
+Whether to download the latest nightly binaries of the LSP server.
+odoo-lsp is under heavy development and therefore it is advisable to leave this at true,
+but set to false if you encounter major problems with the LSP server.
+
+### `odoo-lsp.binary.overrideVersion`
+
+Specify the version of the LSP server to download among those listed at [Releases](https://github.com/Desdaemon/odoo-lsp/releases).
+Overrides [`binary.preferNightly`](#odoolsp-binaryprefernightly) if set.
