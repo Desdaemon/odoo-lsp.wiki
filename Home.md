@@ -7,6 +7,9 @@ In short, they are similar to the arguments passed to `--addons-path` when start
 By default, when starting an editing session the only root is the working directory, and you can configure
 this per directory by placing an `.odoo_lsp` JSON configuration file at the directory from which you launch your editor.
 
+> **Note:**
+> If you're using VSCode [multi-root workspaces](https://code.visualstudio.com/docs/editor/workspaces#_multiroot-workspaces), they have the same effect as manually specifying addon roots in `.odoo_lsp`.
+
 ```jsonc
 // A sample configuration file
 {
