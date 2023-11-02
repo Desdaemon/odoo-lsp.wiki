@@ -23,6 +23,10 @@
 - :snake: `_inherit=`
 - :snake: `comodel_name` for relational fields
 - :snake: `_name=` (references only)
+- :snake: Mapped access (completions only)
+  - `fields.*(related='..')`
+  - `@api.{depends,constrains}('..')`
+  - `Model.{mapped,sorted,..}('..')`
 
 [![model demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/model.gif)](https://asciinema.org/a/604545)
 
@@ -35,7 +39,7 @@
 ## Browse records and models 🐍 📝
 
 - VSCode: <kbd>Ctrl+T</kbd>, or **Quick Open** <kbd>Ctrl+P</kbd> and prefix with `#`
-- Helix: <kbd>gS</kbd> in normal mode
+- Helix: <kbd>Space</kbd> then <kbd>Shift+S</kbd> in normal mode
 
 By default, records and models are matched by prefix, unless when the query contains a period in which case
 it will be parsed as a module-scoped query. For example `base.view_` searches for:
