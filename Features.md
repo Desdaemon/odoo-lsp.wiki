@@ -3,6 +3,11 @@
 - :memo: XML
 - :coffee: JavaScript
 
+## CLI commands
+
+- `odoo-lsp init` generates an `.odoo_lsp` config file for the LSP
+- `odoo-lsp tsconfig` generates a `tsconfig.json` prefilled with [paths](https://www.typescriptlang.org/tsconfig#paths) to legacy modules
+
 ## Completion, definition and references for XML records
 - :snake: `*.env.ref()`
 - :snake: `request.render()`
