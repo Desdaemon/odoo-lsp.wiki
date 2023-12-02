@@ -55,18 +55,18 @@
 
 | Usage                               | Completions | References | Definitions | Hover |
 | ----------------------------------- | :---------: | :--------: | :---------: | :---: |
-| `@api.depends('..')`                |      x      |            |             |   x   |
-| `@api.constrains('..')`             |      x      |            |             |   x   |
-| `@api.onchange('..')`               |      x      |            |             |   x   |
-| `Model.create({'..'})`              |      x      |            |             |   x   |
-| `Model.write({'..'})`               |      x      |            |             |   x   |
-| `Model.mapped('..')`                |      x      |            |             |   x   |
+| `@api.depends('..')`                |      x      |            |      x      |   x   |
+| `@api.constrains('..')`             |      x      |            |      x      |   x   |
+| `@api.onchange('..')`               |      x      |            |      x      |   x   |
+| `Model.create({'..'})`              |      x      |            |      x      |   x   |
+| `Model.write({'..'})`               |      x      |            |      x      |   x   |
+| `Model.mapped('..')`                |      x      |            |      x      |   x   |
 | `Model.mapped(lambda r: r.field)`   |      x      |     x      |      x      |   x   |
-| `Model.filtered('..')`              |      x      |            |             |   x   |
+| `Model.filtered('..')`              |      x      |            |      x      |   x   |
 | `Model.filtered(lambda r: r.field)` |      x      |     x      |      x      |   x   |
-| `Model.sorted('..')`                |      x      |            |             |   x   |
+| `Model.sorted('..')`                |      x      |            |      x      |   x   |
 | `Model.sorted(lambda r: r.field)`   |      x      |     x      |      x      |   x   |
-| `domain=[('..')]`\*\*               |      x      |            |             |   x   |
+| `domain=[('..')]`\*\*               |      x      |            |      x      |   x   |
 | `fields.*(domain='[("..")]')`       |             |            |             |       |
 | `Model.copy({'..'})`                |             |            |             |       |
 | `Model.read(['..'])`                |             |            |             |       |
