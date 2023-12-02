@@ -9,6 +9,7 @@
 | `ref=`                   |      x      |      x       |      x      |       |
 | `<menuitem parent='..'>` |      x      |      x       |      x      |       |
 | `<menuitem action='..'>` |             |              |      x      |       |
+| `groups=`                |             |              |             |       |
 
 </details>
 
