@@ -31,7 +31,7 @@
 - :snake: Mapped access (completions, hover)
   - `fields.*(related='..')`
   - `@api.{depends,constrains}('..')`
-  - `Model.{mapped,sorted,..}('..')`
+  - `Model.{mapped,sorted,create,write..}(..)`
   - Fields in domains (for `search`, `read_group` etc.)
 
 [![model demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/model.gif)](https://asciinema.org/a/604545)
