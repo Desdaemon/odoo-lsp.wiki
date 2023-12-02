@@ -8,7 +8,7 @@
 | `id=`                    |             |      x       |             |       |
 | `ref=`                   |      x      |      x       |      x      |       |
 | `<menuitem parent='..'>` |      x      |      x       |      x      |       |
-| `<menuitem action='..'>` |             |              |             |       |
+| `<menuitem action='..'>` |             |              |      x      |       |
 
 </details>
 
