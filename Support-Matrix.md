@@ -38,7 +38,7 @@
 </details>
 
 <details open>
-  <summary>Fields</fields>
+  <summary>Fields</summary>
 
 | Usage                 | Completions | References | Definitions | Hover |
 | --------------------- | :---------: | :--------: | :---------: | :---: |
