@@ -28,7 +28,7 @@
 - :snake: `_inherit=`
 - :snake: `comodel_name` for relational fields
 - :snake: `_name=` (references only)
-- :snake: Mapped access (completions only)
+- :snake: Mapped access (completions, hover)
   - `fields.*(related='..')`
   - `@api.{depends,constrains}('..')`
   - `Model.{mapped,sorted,..}('..')`
