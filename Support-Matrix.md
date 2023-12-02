@@ -18,9 +18,9 @@
 
 | Usage        | Completions | References | Definitions | Hover |
 | ------------ | :---------: | :--------: | :---------: | :---: |
-| `t-inherit=` |      x      |            |      x      |       |
-| `t-call=`    |      x      |            |      x      |       |
-| `t-name=`    |             |            |             |       |
+| `t-inherit=` |      x      |      x     |      x      |       |
+| `t-call=`    |      x      |      x     |      x      |       |
+| `t-name=`    |             |      x     |             |       |
 
 </details>
 
@@ -33,7 +33,7 @@
 | `_inherit=`          |      x      |     x      |      x      |   x   |
 | `_inherits=`         |             |            |             |       |
 | `comodel_name=`      |      x      |     x      |      x      |   x   |
-| `_name=`             |             |     x      |             |       |
+| `_name=`             |             |     x      |      x      |   x   |
 | `@api.returns('..')` |             |            |             |       |
 
 </details>
@@ -104,9 +104,9 @@
 
 | Usage               | Completions | References | Definitions | Hover |
 | ------------------- | :---------: | :--------: | :---------: | :---: |
-| `env.user`          |             |            |      x      |   x   |
-| `env.company`       |             |            |      x      |   x   |
-| `env.companies`     |             |            |      x      |   x   |
+| `env.user`          |             |            |             |       |
+| `env.company`       |             |            |             |       |
+| `env.companies`     |             |            |             |       |
 | `group_operator=`   |             |            |             |       |
 | `Selection` choices |             |            |             |       |
 | `Model._origin`     |             |            |             |       |
