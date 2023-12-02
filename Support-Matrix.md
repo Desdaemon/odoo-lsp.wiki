@@ -90,8 +90,11 @@
 <details open>
   <summary>Owl components</summary>
 
-| Usage | Completions | References | Definitions | Hover |
-| ----- | :---------: | :--------: | :---------: | :---: |
+| Usage                    | Completions | References | Definitions | Hover |
+| ------------------------ | :---------: | :--------: | :---------: | :---: |
+| `static template=`       |             |            |             |       |
+| `<Component />`          |             |            |             |       |
+| `<Component props=.. />` |             |            |             |       |
 
 </details>
 
