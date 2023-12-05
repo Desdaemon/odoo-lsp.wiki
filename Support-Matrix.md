@@ -93,7 +93,7 @@
 
 | Usage                    | Completions | References | Definitions | Hover |
 | ------------------------ | :---------: | :--------: | :---------: | :---: |
-| `static template=`       |             |            |             |       |
+| `static template=`       |             |      x     |      x      |       |
 | `<Component />`          |             |            |             |       |
 | `<Component props=.. />` |             |            |             |       |
 
