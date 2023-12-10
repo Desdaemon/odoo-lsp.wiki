@@ -44,7 +44,7 @@
 | Usage                 | Completions | References | Definitions | Hover |
 | --------------------- | :---------: | :--------: | :---------: | :---: |
 | `Model.field`         |      x      |     x      |      x      |   x   |
-| `related=`            |      x      |            |             |   x   |
+| `related=`            |      x      |            |      x      |   x   |
 | `inverse_name=`       |             |            |             |       |
 | `Model._fields['..']` |             |            |             |       |
 
