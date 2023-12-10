@@ -30,17 +30,17 @@ A more complete listing is also available in the [Support Matrix](./Support-Matr
 - :snake: `_inherit=`
 - :snake: `comodel_name` for relational fields
 - :snake: `_name=` (references only)
-- :snake: Mapped access (completions, hover)
-  - `fields.*(related='..')`
-  - `@api.{depends,constrains}('..')`
-  - `Model.{mapped,sorted,create,write..}(..)`
-  - Fields in domains (for `search`, `read_group` etc.)
 
 [![model demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/model.gif)](https://asciinema.org/a/604545)
 
 ## Completion and definition for model fields
 - :memo: `name=`
 - :snake: `Model.field`
+- :snake: Mapped access (completions, hover)
+  - `fields.*(related='..')`
+  - `@api.{depends,constrains}('..')`
+  - `Model.{mapped,sorted,create,write..}(..)`
+  - Fields in domains (for `search`, `read_group` etc.)
 
 [![field demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/fields.gif)](https://asciinema.org/a/605164)
 
