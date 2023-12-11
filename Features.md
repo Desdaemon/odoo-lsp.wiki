@@ -20,10 +20,11 @@ A more complete listing is also available in the [Support Matrix](./Support-Matr
 
 [![inherit_id demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.gif)](https://asciinema.org/a/604546)
 
-## 📝 Completion, definition and references for QWeb templates
+## Completion, definition and references for QWeb templates
 
-- `t-inherit=`, `t-call=`
+- :memo: `t-inherit=`, `t-call=`
   - No usage references yet
+- :coffee: `static template=`
 
 ## Completion, definition and references for models
 - :snake: `*.env[]`
@@ -55,3 +56,8 @@ it will be parsed as a module-scoped query. For example `base.view_` searches fo
 - all models whose `_name` starts with `view_`
 
 [![symbols demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/symbols.gif)](https://asciinema.org/a/604560)
+
+## Diagnostics
+
+- :snake: Non-existent fields, XML records
+- :snake: Invalid dotted access
