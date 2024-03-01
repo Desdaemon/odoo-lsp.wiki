@@ -69,9 +69,9 @@
 | `domain=[('..')]`\*\*               |      x      |            |      x      |   x   |
 | `fields.*(domain='[("..")]')`       |             |            |             |       |
 | `Model.copy({'..'})`                |             |            |             |       |
-| `Model.read(['..'])`                |             |            |             |       |
-| `Model.read_group(fields=['..'])`   |             |            |             |       |
-| `Model.read_group(groupby=['..'])`  |             |            |             |       |
+| `Model.read(['..'])`                |      x      |            |      x      |   x   |
+| `Model.read_group(fields=['..'])`   |      x      |            |      x      |   x   |
+| `Model.read_group(groupby=['..'])`  |      x      |            |      x      |   x   |
 | `Model.fields_get(['..'])`          |             |            |             |       |
 
 </details>
