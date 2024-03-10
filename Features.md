@@ -61,3 +61,25 @@ it will be parsed as a module-scoped query. For example `base.view_` searches fo
 
 - :snake: Non-existent fields, XML records
 - :snake: Invalid dotted access
+
+## VS Code extension features
+
+### Syntax enhancements
+
+Language injections for Python, JavaScript and XPath expressions in XML attributes.
+
+- :snake: `t-*` and other attributes
+- :coffee: `t-on-click*`
+- :memo: `<xpath expr=".." />` (requires the [XSLT/XPath](https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath) extension)
+
+https://github.com/Desdaemon/odoo-lsp/assets/36768030/6003d5fe-9617-41df-ae3d-a704af77455c
+
+### Odoo XML completions and diagnostics
+
+Schema sourced from the official XML validator used by Odoo.
+Supports `<record>`, `<field>`, `<menuitem>` and many other structures.
+Powered by the [XML](https://marketplace.visualstudio.com/items?itemName=DotJoshJohnson.xml) extension.
+
+https://github.com/Desdaemon/odoo-lsp/assets/36768030/5b70ae1d-022e-45f4-92ad-a9dae0840322
+
+
