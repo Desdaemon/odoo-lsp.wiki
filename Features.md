@@ -24,6 +24,7 @@ A more complete listing is also available in the [Support Matrix](./Support-Matr
 
 - :memo: `t-inherit=`, `t-call=`
   - No usage references yet
+- :memo: `<Component prop=".." />`
 - :coffee: `static template=`
 
 ## Completion, definition and references for models
