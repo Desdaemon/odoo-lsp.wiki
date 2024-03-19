@@ -3,12 +3,12 @@
 
 | Usage                    | Completions | References\* | Definitions | Hover |
 | ------------------------ | :---------: | :----------: | :---------: | :---: |
-| `*.env.ref('..')`        |      x      |      x       |      x      |       |
-| `request.render('..')`   |      x      |      x       |      x      |       |
+| `*.env.ref('..')`        |      x      |      x       |      x      |   x   |
+| `request.render('..')`   |      x      |      x       |      x      |   x   |
 | `id=`                    |             |      x       |             |       |
-| `ref=`                   |      x      |      x       |      x      |       |
-| `<menuitem parent='..'>` |      x      |      x       |      x      |       |
-| `<menuitem action='..'>` |             |              |      x      |       |
+| `ref=`                   |      x      |      x       |      x      |   x   |
+| `<menuitem parent='..'>` |      x      |      x       |      x      |   x   |
+| `<menuitem action='..'>` |             |              |      x      |   x   |
 | `groups=`                |             |              |             |       |
 
 </details>
