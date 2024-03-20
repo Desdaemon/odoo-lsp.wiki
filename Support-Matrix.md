@@ -9,7 +9,7 @@
 | `ref=`                   |      x      |      x       |      x      |   x   |
 | `<menuitem parent='..'>` |      x      |      x       |      x      |   x   |
 | `<menuitem action='..'>` |             |              |      x      |   x   |
-| `groups=`                |             |              |             |       |
+| `groups=`                |      x      |      x       |      x      |   x   |
 
 </details>
 
@@ -95,7 +95,7 @@
 | ------------------------ | :---------: | :--------: | :---------: | :---: |
 | `static template=`       |             |      x     |      x      |       |
 | `<Component />`          |             |            |             |       |
-| `<Component props=.. />` |             |            |             |       |
+| `<Component props=.. />` |      x      |            |      x      |       |
 
 </details>
 
