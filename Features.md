@@ -10,8 +10,8 @@ A more complete listing is also available in the [Support Matrix](./Support-Matr
 
 - `odoo-lsp init` generates an `.odoo_lsp` config file for the LSP
 - `odoo-lsp tsconfig` generates a `tsconfig.json` prefilled with [paths](https://www.typescriptlang.org/tsconfig#paths) to legacy modules
-- `odoo-lsp self-update` to update the binary.  
-  Also recommended to add `--nightly` flag while the LSP is still under heavy development.
+- `odoo-lsp self-update` to update the binary  
+  Also recommended to add `--nightly` flag while the LSP is still under heavy development
 
 ## Completion, definition and references for XML records
 - :snake: `*.env.ref()`
