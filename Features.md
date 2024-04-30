@@ -64,8 +64,8 @@ odoo-lsp offers a non-standard syntax to annotate the model of a binding in XML:
 
 ## Browse records and models 🐍 📝
 
-- VSCode: <kbd>Ctrl+T</kbd>, or **Quick Open** <kbd>Ctrl+P</kbd> and prefix with `#`
-- Helix: <kbd>Space</kbd> then <kbd>Shift+S</kbd> in normal mode
+- VSCode: <kbd>Ctrl + T</kbd>, or **Quick Open** <kbd>Ctrl + P</kbd> and prefix with `#`
+- Helix: <kbd>Space</kbd> then <kbd>Shift + S</kbd> in normal mode
 
 By default, records and models are matched by prefix, unless when the query contains a period in which case
 it will be parsed as a module-scoped query. For example `base.view_` searches for:
