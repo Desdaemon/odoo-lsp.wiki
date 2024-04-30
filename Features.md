@@ -4,11 +4,14 @@ A more complete listing is also available in the [Support Matrix](./Support-Matr
 - :snake: Python
 - :memo: XML
 - :coffee: JavaScript
+- :star2: Specific to odoo-lsp
 
 ## CLI commands
 
 - `odoo-lsp init` generates an `.odoo_lsp` config file for the LSP
 - `odoo-lsp tsconfig` generates a `tsconfig.json` prefilled with [paths](https://www.typescriptlang.org/tsconfig#paths) to legacy modules
+- `odoo-lsp self-update` to update the binary.  
+  Also recommended to add `--nightly` flag while the LSP is still under heavy development.
 
 ## Completion, definition and references for XML records
 - :snake: `*.env.ref()`
@@ -19,6 +22,19 @@ A more complete listing is also available in the [Support Matrix](./Support-Matr
 - :memo: `<menuitem parent=".." />`
 
 [![inherit_id demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.gif)](https://asciinema.org/a/604546)
+
+### :star2: Model annotations
+
+odoo-lsp offers a non-standard syntax to annotate the model of a binding in XML:
+
+```xml
+<template>
+  <!-- @type foo stock.picking -->
+  <t t-out="foo.|"/>
+  <!--          ^
+                fields of stock.picking should appear here -->
+</template>
+```
 
 ## Completion, definition and references for QWeb templates
 
