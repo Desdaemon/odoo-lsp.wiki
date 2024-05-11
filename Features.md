@@ -23,7 +23,7 @@ A more complete listing is also available in the [Support Matrix](./Support-Matr
 
 [![inherit_id demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/inherit_id.gif)](https://asciinema.org/a/604546)
 
-### :star2: Model annotations
+### 🌟 Model annotations
 
 odoo-lsp offers a non-standard syntax to annotate the model of a binding in XML:
 
