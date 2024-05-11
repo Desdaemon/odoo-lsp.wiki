@@ -40,5 +40,5 @@ but set to false if you encounter major problems with the LSP server.
 
 ### `odoo-lsp.binary.overrideVersion`
 
-Specify the version of the LSP server to download among those listed at [Releases](https://github.com/Desdaemon/odoo-lsp/releases).
+Specify the version (i.e. Git tag) of the LSP server to download among those listed at [Releases](https://github.com/Desdaemon/odoo-lsp/releases).
 Overrides [`binary.preferNightly`](#odoolsp-binaryprefernightly) if set.
