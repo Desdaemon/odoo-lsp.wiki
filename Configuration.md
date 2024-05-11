@@ -28,6 +28,10 @@ The maximum number of items to show in the workspace symbols browser.
 
 The maximum number of model/record references to retrieve at once.
 
+### `odoo-lsp.completions.limit`
+
+The maximum number of completion entries to retrieve at once.
+
 ### `odoo-lsp.binary.preferNightly`
 
 Whether to download the latest nightly binaries of the LSP server.
