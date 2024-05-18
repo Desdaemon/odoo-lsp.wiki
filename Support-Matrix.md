@@ -93,9 +93,9 @@
 
 | Usage                    | Completions | References | Definitions | Hover |
 | ------------------------ | :---------: | :--------: | :---------: | :---: |
-| `static template=`       |             |      x     |      x      |       |
-| `<Component />`          |             |            |      x      |       |
-| `<Component props=.. />` |      x      |            |      x      |       |
+| `static template=`       |             |      x     |      x      |   x   |
+| `<Component />`          |             |            |      x      |   x   |
+| `<Component props=.. />` |      x      |            |      x      |   x   |
 
 </details>
 
