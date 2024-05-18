@@ -64,7 +64,7 @@ odoo-lsp offers a non-standard syntax to annotate the model of a binding in XML:
 
 ## Code actions
 
-###### :memo: Jump to Owl component definition
+###### 📝 Jump to Owl component definition
 
 [goto_owl.webm](https://github.com/Desdaemon/odoo-lsp/assets/36768030/b807c968-cc76-4c2c-9e3d-d3eac33f240f)
 
