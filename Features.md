@@ -62,6 +62,12 @@ odoo-lsp offers a non-standard syntax to annotate the model of a binding in XML:
 
 [![field demo](https://raw.githubusercontent.com/Desdaemon/odoo-lsp/main/static/fields.gif)](https://asciinema.org/a/605164)
 
+## Code actions
+
+- :memo: Go to associated Owl template
+
+[goto_owl.webm](https://github.com/Desdaemon/odoo-lsp/assets/36768030/b807c968-cc76-4c2c-9e3d-d3eac33f240f)
+
 ## Browse records and models 🐍 📝
 
 - VSCode: <kbd>Ctrl + T</kbd>, or **Quick Open** <kbd>Ctrl + P</kbd> and prefix with `#`
