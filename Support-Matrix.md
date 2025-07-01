@@ -13,7 +13,7 @@
 | `<menuitem parent='..'>` |      x      |      x       |      x      |   x   |
 | `<menuitem action='..'>` |             |              |      x      |   x   |
 | `groups=`                |      x      |      x       |      x      |   x   |
-| `<button name='..'>`     |      x      |      x       |      x      |   x   |
+| `<button name='..'>`     |      x      |              |      x      |   x   |
 | `<field widget='..'>`    |      x      |              |      x      |       |
 
 </details>
