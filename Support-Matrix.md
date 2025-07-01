@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page might be out of date. Suggestions and requests via issues/discussions are welcome!
+
 <details open>
   <summary>XML references</summary>
 
@@ -5,11 +8,13 @@
 | ------------------------ | :---------: | :----------: | :---------: | :---: |
 | `*.env.ref('..')`        |      x      |      x       |      x      |   x   |
 | `request.render('..')`   |      x      |      x       |      x      |   x   |
-| `id=`                    |             |      x       |             |       |
+| `id=`                    |      x      |              |      x      |   x   |
 | `ref=`                   |      x      |      x       |      x      |   x   |
 | `<menuitem parent='..'>` |      x      |      x       |      x      |   x   |
 | `<menuitem action='..'>` |             |              |      x      |   x   |
 | `groups=`                |      x      |      x       |      x      |   x   |
+| `<button name='..'>`     |      x      |      x       |      x      |   x   |
+| `<field widget='..'>`    |      x      |              |      x      |       |
 
 </details>
 
@@ -73,6 +78,7 @@
 | `Model.read_group(fields=['..'])`   |      x      |            |      x      |   x   |
 | `Model.read_group(groupby=['..'])`  |      x      |            |      x      |   x   |
 | `Model.fields_get(['..'])`          |             |            |             |       |
+| `Command.create({'..'})`            |      x      |            |      x      |   x   |
 
 </details>
 
@@ -81,10 +87,10 @@
 
 | Usage            | Completions | References | Definitions | Hover |
 | ---------------- | :---------: | :--------: | :---------: | :---: |
-| `compute=`       |             |            |             |       |
-| `inverse=`       |             |            |             |       |
+| `compute=`       |      x      |            |      x      |   x   |
+| `inverse=`       |      x      |            |      x      |   x   |
 | `default=`       |             |            |             |       |
-| `Model.method()` |             |            |             |       |
+| `Model.method()` |      x      |            |      x      |   x   |
 
 </details>
 
