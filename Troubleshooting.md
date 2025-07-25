@@ -1,6 +1,8 @@
 ## "Failed to download odoo-lsp binary: ..."
 
-If you are having issues with the extension not being able to download the binary, try downloading or installing the odoo-lsp binary onto your local PATH, e.g. `~/.local/bin`. The extension will automatically pick it up, and you can always update the binary using `odoo-lsp self-update`.
+If you are having issues with the extension not being able to download the binary, try downloading or installing the odoo-lsp binary onto your local PATH, e.g. `~/.local/bin`. The extension will automatically pick up on it, and you can always update the binary using `odoo-lsp self-update`.
+
+If for some reason the VSCode extension still can't find odoo-lsp, try passing the absolute path as the `SERVER_PATH` environment variable, i.e. `SERVER_PATH=<path to odoo-lsp> code ...`.
 
 ## odoo-lsp is hogging too much memory!
 
