@@ -105,4 +105,18 @@ Powered by the [XML](https://marketplace.visualstudio.com/items?itemName=DotJosh
 
 https://github.com/Desdaemon/odoo-lsp/assets/36768030/5b70ae1d-022e-45f4-92ad-a9dae0840322
 
+## Anti-features
+
+Things that are explicitly non-goals for odoo-lsp but might be implemented either in [odoo-ls] or (based)pyright:
+
+- Be a complete, generic-purpose language server for Python; odoo-lsp is best run as a sidecar for pyright.
+- Integrate Odoo recordsets into pyright's typesystem; consider [Odoo IDE] instead
+- Be used as a linter for known bad code patterns; [odoo-ls] implements more opinionated diagnostics
+- Be a robust, infallible language server; odoo-lsp is a technical sandbox first and foremost, and the barrier to contribution is also lower as a consequence.
+
+That said, these are not hard rules and may change as more contributions are made.
+
+[odoo-ls]: https://github.com/odoo/odoo-ls
+[Odoo IDE]: https://marketplace.visualstudio.com/items?itemName=trinhanhngoc.vscode-odoo
+
 
