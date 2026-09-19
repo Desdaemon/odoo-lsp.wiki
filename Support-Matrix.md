@@ -15,6 +15,25 @@
 | `groups=`                |      x      |      x       |      x      |   x   |
 | `<button name='..'>`     |      x      |              |      x      |   x   |
 | `<field widget='..'>`    |      x      |              |      x      |       |
+| `<field name='code'>`\*\*\* |      x      |              |      x      |   x   |
+
+XML IDs declared through `<function model="ir.model.data" name="_update_xmlids">` are indexed as
+definitions, so references to them resolve from anywhere. The declaration itself offers no assists.
+
+</details>
+
+<details open>
+  <summary>XML schema</summary>
+
+Element names, attribute names and attribute values are checked against the bundled RELAX NG schema.
+Unknown elements, unknown attribute values and missing required attributes are reported as
+diagnostics. Turn this off with `xml.schemaCompletions` if you use another XML schema provider.
+
+| Usage                     | Completions | References | Definitions | Hover |
+| ------------------------- | :---------: | :--------: | :---------: | :---: |
+| `<element>` names         |      x      |            |             |   x   |
+| `attribute=` names        |      x      |            |             |   x   |
+| `attribute="value"` enums |      x      |            |             |       |
 
 </details>
 
@@ -26,6 +45,7 @@
 | `t-inherit=` |      x      |      x     |      x      |       |
 | `t-call=`    |      x      |      x     |      x      |       |
 | `t-name=`    |             |      x     |             |       |
+| `t-*=` \*\*\*\*  |      x      |            |      x      |   x   |
 
 </details>
 
@@ -50,7 +70,7 @@
 | --------------------- | :---------: | :--------: | :---------: | :---: |
 | `Model.field`         |      x      |     x      |      x      |   x   |
 | `related=`            |      x      |            |      x      |   x   |
-| `inverse_name=`       |             |            |             |       |
+| `inverse_name=`       |      x      |            |      x      |   x   |
 | `Model._fields['..']` |             |            |             |       |
 
 </details>
@@ -91,6 +111,33 @@
 | `inverse=`       |      x      |            |      x      |   x   |
 | `default=`       |             |            |             |       |
 | `Model.method()` |      x      |            |      x      |   x   |
+| `BaseModel` methods\*\*\*\*\* |      x      |            |      x      |   x   |
+
+Methods that declare `-> Self`, or that carry `@api.returns('self')`, keep the model of the record
+set they are called on, so chains like `record.sudo().browse(ids).field` resolve.
+
+</details>
+
+<details open>
+  <summary>Configuration parameters</summary>
+
+| Usage                             | Completions | References | Definitions | Hover |
+| --------------------------------- | :---------: | :--------: | :---------: | :---: |
+| `*.get_param('..')`               |      x      |     x      |      x      |   x   |
+| `*.set_param('..')`               |      x      |     x      |      x      |   x   |
+| `fields.*(config_parameter='..')` |      x      |     x      |      x      |   x   |
+| `<field name='key'>`              |             |     x      |      x      |   x   |
+
+</details>
+
+<details open>
+  <summary>JavaScript</summary>
+
+| Usage                        | Completions | References | Definitions | Hover |
+| ---------------------------- | :---------: | :--------: | :---------: | :---: |
+| `orm.call('..', ..)`         |      x      |            |      x      |   x   |
+| `orm.call(.., '..')`         |      x      |            |      x      |   x   |
+| `{ *_view_ref: '..' }`       |      x      |            |      x      |   x   |
 
 </details>
 
@@ -131,4 +178,9 @@
 </details>
 
 \*: Implementations, but may also refer to usage references.  
-\*\*: Methods like `search`, `search_read` that take this parameter.
+\*\*: Methods like `search`, `search_read` that take this parameter.  
+\*\*\*: On `ir.actions.server` records, whose Python code is analyzed with `records`, `record` and `env` in scope.  
+\*\*\*\*: Python expressions in `t-` attributes, e.g. `t-value=`, `t-out=`, `t-if=`. Annotate a variable's
+model with a preceding `<!-- @type name model.name -->` comment.  
+\*\*\*\*\*: `browse`, `sudo`, `mapped` and the rest of `BaseModel`, read from the Odoo source in your
+configured roots. Every model inherits them, and jumping to one lands in `odoo/models.py`.
